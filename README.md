@@ -4,7 +4,6 @@ Paying full price for Unbounce is optional if you are a new customer. The right 
 
 Choose the monthly plan and you get a **20% discount** for your first 3 months, worth about $150 on the Optimize plan. Choose an annual plan and you get a **35% discount** on your first year, worth $1,045.80 on that same plan. If you already know you will use Unbounce for most of the year, annual billing is the smarter buy.
 
-
 You do not have to hunt for a promo code or type anything at checkout. Start from the partner link below, and the exclusive discounts travel with you to signup.
 
 ### 👉 [Claim your Unbounce discount](https://unbounce.partnerlinks.io/claim-exclusive-discount)
